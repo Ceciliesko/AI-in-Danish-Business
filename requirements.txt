@@ -1,3 +1,4 @@
+
 requests
 pandas
 numpy
@@ -10,4 +11,3 @@ torch
 transformers
 notebook
 ipykernel
-15%
